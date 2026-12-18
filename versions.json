@@ -1,11 +1,11 @@
 {
   "openclaw": {
     "digest": "sha256:30970ec0349eabf44e4817393990a7ff69a25910201e204bdc0e0e9ad3bdc6bf",
-    "updated_at": "2026-12-18T12:07:35Z"
+    "updated_at": "2026-12-18T21:40:03Z"
   },
   "claude_code": {
-    "version": "2.1.352",
-    "updated_at": "2026-12-18T12:07:35Z"
+    "version": "2.1.353",
+    "updated_at": "2026-12-18T21:40:03Z"
   },
   "last_build": ""
 }
